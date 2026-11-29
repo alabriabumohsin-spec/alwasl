@@ -1,4 +1,37 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com" crossorigin><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><base target="_self"></head><body>
+<!-- ===== وضع الصيانة: خلّ MAINT = false لرجوع الموقع. رابط العامل (?w=) يظل شغال ===== -->
+<script>(function(){var MAINT=true;if(!MAINT||/[?&]w=/.test(location.search))return;window.MAINT=true;document.documentElement.classList.add('maint');document.title='استراحة بستان الوصل · متوقفة للصيانة';})();</script>
+<style>
+#maint{display:none}
+html.maint body>*:not(#maint){display:none!important}
+html.maint,html.maint body{background:#173B2D}
+html.maint #maint{display:flex;min-height:100vh;min-height:100dvh;align-items:center;justify-content:center;box-sizing:border-box;padding-block:40px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));background:radial-gradient(120% 80% at 50% 0%,#1F4D3A 0%,#173B2D 60%);color:#F4F6F1;font-family:'Alexandria','IBM Plex Sans Arabic',Tahoma,sans-serif;text-align:center;direction:rtl}
+#maint .mbox{max-width:460px;display:flex;flex-direction:column;align-items:center;gap:16px}
+#maint h1{margin:4px 0 0;font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.3;text-wrap:balance}
+#maint .mtag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(217,184,114,.55);color:#D9B872;border-radius:999px;padding:6px 16px;font-size:14px;font-weight:600}
+#maint p{margin:0;font-size:17px;line-height:1.8;color:#C9D6CC}
+#maint .en{font-size:14px;color:#9FB5A7;direction:ltr;line-height:1.6}
+#maint .mbtns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:6px}
+#maint a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
+#maint a.ig{background:#D9B872;color:#173B2D}
+#maint a.wa{border:1.5px solid rgba(217,184,114,.6);color:#F4F6F1}
+#maint hr{width:60px;border:0;border-top:1px solid rgba(217,184,114,.4);margin:4px 0}
+</style>
+<div id="maint" role="main">
+  <div class="mbox">
+    <svg aria-hidden="true" width="72" height="72" viewBox="0 0 200 200"><rect x="93" y="84" width="14" height="96" rx="2" fill="#D9B872"/><g fill="#D9B872" transform="translate(20 -8)"><path d="M80 100 Q72 55 80 8 Q88 55 80 100 Z"/><path d="M80 100 Q84 50 122 24 Q104 60 80 100 Z"/><path d="M80 100 Q76 50 38 24 Q56 60 80 100 Z"/><path d="M80 100 Q100 52 150 56 Q112 66 80 100 Z"/><path d="M80 100 Q60 52 10 56 Q48 66 80 100 Z"/><path d="M80 100 Q112 68 156 96 Q116 84 80 100 Z"/><path d="M80 100 Q48 68 4 96 Q44 84 80 100 Z"/></g></svg>
+    <span class="mtag">🛠️ أعمال صيانة</span>
+    <h1>استراحة بستان الوصل متوقفة مؤقتاً</h1>
+    <p>نعتذر منكم، الاستراحة متوقفة عن التأجير بسبب أعمال الصيانة حتى إشعار آخر. نشتغل على تجهيزها عشان نستقبلكم بأفضل صورة، وبنعلن موعد رجوع الحجوزات في الانستجرام.</p>
+    <div class="mbtns">
+      <a class="ig" href="https://www.instagram.com/alwasl.chalet/" target="_blank" rel="noopener">تابعنا على الانستجرام</a>
+      <a class="wa" href="https://wa.me/96872217223" target="_blank" rel="noopener">تواصل معنا</a>
+    </div>
+    <hr>
+    <p class="en">Bustan Al Wasl is temporarily closed for maintenance until further notice. Thank you for your patience.</p>
+  </div>
+</div>
+<!-- ===== /وضع الصيانة ===== -->
 <title>استراحة بستان الوصل</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -675,6 +708,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <script>
 /* alwasl.om — البيانات (الأيام المحجوزة) تجي من جوجل سكربت، وطلبات الحجز ومشتريات العامل تنرسل له */
 (function(){
+  if (window.MAINT) return;
   var EXEC = 'https://script.google.com/macros/s/AKfycbyOtXZi8C0dK-JLjJKYCbLufEucggBemQJWz3PEo0XFt63hId7POys1V15PHMOmUpmHcA/exec';
   var q = location.search.replace(/^\?/, '').replace(/[^\w=&%.-]/g, '');
   var GSRC = EXEC + '?js=1' + (q ? '&' + q : '') + '&t=' + Date.now();
